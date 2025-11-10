@@ -10,5 +10,5 @@
     - name: Guardar resultado
       copy:
         content: "{{ lldp_info.stdout }}"
-        dest: "/home/abonino/Proyectos/lldp/.lldp/{{ inventory_hostname }}_lldp.txt"
+        dest: "/home/abonino/Proyectos/lldp/.lldp/{{ inventory_hostname }}_lldp_new.txt"
       delegate_to: localhost
